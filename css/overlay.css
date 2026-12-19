@@ -1,0 +1,99 @@
+footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--soft);
+  font-size: 12px;
+  padding: 70px 20px 50px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: #05070dcc;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  backdrop-filter: blur(6px);
+  overflow: auto;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal .panel {
+  max-width: 600px;
+  width: 100%;
+  background: #0f1424;
+  margin: auto;
+  max-height: 92vh;
+  overflow: auto;
+  animation: pop .25s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(.94);
+    opacity: 0;
+  }
+}
+
+.x {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  background: none;
+  border: 0;
+  color: var(--soft);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.pm {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #0006;
+  border: 1px solid var(--line);
+  margin: 0 0 14px;
+  display: block;
+}
+
+.toast {
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translate(-50%,120px);
+  background: var(--gold);
+  color: #05070d;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  z-index: 80;
+  transition: .3s;
+  max-width: 90vw;
+}
+
+.toast.show {
+  transform: translate(-50%,0);
+}
+
+#mus {
+  position: fixed;
+  left: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom,0px));
+  z-index: 40;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  background: #05070de6;
+  color: var(--gold);
+  cursor: pointer;
+  font-size: 17px;
+  display: none;
+}
