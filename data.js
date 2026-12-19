@@ -15,7 +15,7 @@ export default {
   gwa: "1.87",
   about: [
     "Motivated Computer Science student at Sorsogon State University with a passion for technology and problem-solving. Enthusiastic about fitness, especially calisthenics.",
-    "Add what you’re looking for here: internship, first job, collaboration."
+    "Currently looking for an internship where I can grow as a software developer and work on real projects."
   ],
   info: [
     ["Course", "Bachelor of Science in Computer Science"],
